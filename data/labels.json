@@ -1,0 +1,12 @@
+{
+  "common": {
+    "baseTitle": "My Website",
+    "nav": {
+      "home": "Home"
+    }
+  },
+  "author": {
+    "name": "ACME",
+    "homepage": "https://acme.com"
+  }
+}

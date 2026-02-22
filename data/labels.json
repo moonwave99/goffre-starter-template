@@ -2,7 +2,8 @@
   "common": {
     "baseTitle": "My Website",
     "nav": {
-      "home": "Home"
+      "home": "Home",
+      "about": "About"
     }
   },
   "author": {
